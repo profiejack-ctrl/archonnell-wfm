@@ -16,9 +16,9 @@ const DEFAULT_SETTINGS = {
   location: 'Main Entrance',
   deviceName: 'Front Door Kiosk',
   timezone: 'Asia/Manila',
-  active: false,
+  active: true,
   enabledAt: null,
-  hasPin: false,
+  hasPin: true,
 };
 
 const SETTINGS_KEY = 'kiosk_settings_cache';

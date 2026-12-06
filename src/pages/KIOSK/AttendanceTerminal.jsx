@@ -109,8 +109,8 @@ export default function AttendanceTerminal() {
   const { toast } = useToast();
 
   const [settings, setSettings] = useState(() => kioskService.getSettings());
-  const enabled = settings.active === true;
-  const [unlocked, setUnlocked] = useState(() => kioskService.isUnlocked());
+  const enabled = settings.active !== false;
+  const [unlocked, setUnlocked] = useState(true);
 
   const timezone = settings?.timezone || 'Asia/Manila';
   const [phase, setPhase] = useState('mode');
@@ -180,15 +180,11 @@ export default function AttendanceTerminal() {
   useEffect(() => {
     kioskService.load().then((next) => {
       setSettings(next);
-      setUnlocked(kioskService.isUnlocked());
-      if (next.active) {
-        // The employee directory needs the device token, so only ask for it once unlocked
-        // (handleLockSubmit fetches it right after a successful PIN).
-        if (kioskService.isUnlocked()) {
-          kioskService.getEmployees()
-            .then(setDirectory)
-            .catch(() => {});
-        }
+      setUnlocked(true);
+      if (next.active !== false) {
+        kioskService.getEmployees()
+          .then(setDirectory)
+          .catch(() => {});
       }
     });
     return () => {

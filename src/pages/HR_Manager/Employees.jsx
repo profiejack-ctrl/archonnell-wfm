@@ -345,22 +345,7 @@ export default function Employees() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Employee Management</h1>
-          <p className="text-[14px] text-gray-500 mt-1">Manage your workforce efficiently</p>
-        </div>
-        {/*
-          One way to add a person: the Add Employee form.
-
-          The CSV/JSON import button was removed. It created every account with one shared password
-          ('Welcome@2026'), it was the only path that bypassed the registration form's validation,
-          and it could not be explained in a sentence - which is what made it hard to defend. The
-          form is the honest path and it is the only one left.
-
-          The button, the hidden file input, the CSV parser and the normaliser that existed only to
-          feed it are all gone. The one "Upload" still in this module is the employee's reference
-          photo, which is a different thing entirely and stays.
-        */}
-        <div className="flex items-center gap-3">
-          <Button icon={Plus} size="md" onClick={() => navigate('/employee-registration')}>Add Employee</Button>
+          <p className="text-[14px] text-gray-500 mt-1">Manage your workforce directory and kiosk face registration (synced from HRMS)</p>
         </div>
       </div>
 

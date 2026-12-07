@@ -18,7 +18,6 @@ const KioskSetup = lazy(() => import('./pages/KIOSK/KioskSetup'));
 const Dashboard = lazy(() => import('./pages/HR_Manager/Dashboard'));
 const EmployeeDashboard = lazy(() => import('./pages/Employee/EmployeeDashboard'));
 const Employees = lazy(() => import('./pages/HR_Manager/Employees'));
-const EmployeeRegistration = lazy(() => import('./pages/HR_Manager/EmployeeRegistration'));
 const Attendance = lazy(() => import('./pages/HR_Manager/Attendance'));
 const Shifts = lazy(() => import('./pages/HR_Manager/Shifts'));
 const Timesheets = lazy(() => import('./pages/HR_Manager/Timesheets'));
@@ -83,7 +82,6 @@ function AppRoutes() {
 
       <Route path="/" element={<PrivateLayout><HomeRoute /></PrivateLayout>} />
       <Route path="/employees" element={<PrivateLayout adminOnly><Employees /></PrivateLayout>} />
-      <Route path="/employee-registration" element={<PrivateLayout adminOnly focused><EmployeeRegistration /></PrivateLayout>} />
       <Route path="/attendance" element={<PrivateLayout adminOnly><Attendance /></PrivateLayout>} />
       <Route path="/shifts" element={<PrivateLayout adminOnly><Shifts /></PrivateLayout>} />
       <Route path="/timesheets" element={<PrivateLayout adminOnly><Timesheets /></PrivateLayout>} />

@@ -26,7 +26,6 @@ const ADMIN_PAGES = [
   { key: 'analytics', labelKey: 'nav.analytics', path: '/analytics', icon: BarChart3, terms: 'analytics workforce charts statistics trends dashboard ai insights decisions support' },
   { key: 'reports', labelKey: 'nav.reports', path: '/reports', icon: FileBarChart, terms: 'reports report export pdf csv' },
   { key: 'audit', labelKey: 'nav.auditLogs', path: '/audit-logs', icon: ShieldCheck, terms: 'audit logs activity trail security' },
-  { key: 'registration', labelKey: 'nav.employeeRegistration', path: '/employee-registration', icon: UserPlus, terms: 'registration register new employee onboarding' },
   { key: 'kiosk', labelKey: 'nav.kioskSetup', path: '/kiosk-setup', icon: ScanFace, terms: 'kiosk terminal tablet face setup' },
   { key: 'settings', labelKey: 'nav.settings', path: '/settings', icon: Settings, terms: 'settings preferences password profile account' },
   { key: 'notifications', labelKey: 'nav.notifications', path: '/notifications', icon: Bell, terms: 'notifications alerts inbox' },
